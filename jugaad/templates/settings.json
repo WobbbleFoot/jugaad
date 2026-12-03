@@ -1,0 +1,17 @@
+{
+  "worktree": { "baseRef": "head" },
+  "crossSessionInbound": "accept",
+  "permissions": {
+    "deny": [
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(git push * --force*)",
+      "Bash(git reset --hard origin/*)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./**/*.key)",
+      "Read(./**/*.pem)",
+      "Edit(.claude/settings.json)"
+    ]
+  }
+}
